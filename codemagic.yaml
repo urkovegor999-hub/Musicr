@@ -8,7 +8,7 @@ workflows:
     scripts:
       - name: Extract Android project
         script: |
-          unzip -o LUNO-2.1-MAJOR-UPDATE.zip -d extracted
+          unzip -o LUNO-2.1-UPDATE-4-7.zip -d extracted
           chmod -R 755 extracted
           find extracted -name settings.gradle.kts -print
           find extracted -name build.gradle.kts -print
